@@ -1,0 +1,106 @@
+body.vscode-body {
+    margin: 0;
+    font-family: 'Fira Code', monospace;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+}
+
+.vscode-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.vscode-sidebar {
+    width: 60px;
+    background-color: #252526;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 1rem;
+}
+.sidebar-icons i {
+    color: #bbb;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    cursor: pointer;
+}
+.sidebar-icons i:hover {
+    color: #fff;
+}
+
+/* Main Section */
+.vscode-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar (tabs) */
+.vscode-navbar {
+    background-color: #333;
+    display: flex;
+    border-bottom: 1px solid #444;
+}
+.tab {
+    padding: 0.6rem 1rem;
+    border-right: 1px solid #444;
+    cursor: pointer;
+    color: #888;
+}
+.tab.active {
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+/* Content */
+.vscode-content {
+    flex: 1;
+    padding: 2rem;
+    overflow-y: auto;
+}
+.portfolio-section h1 {
+    color: #569cd6;
+}
+.tech {
+    color: #ce9178;
+}
+.services {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1.5rem;
+}
+.service-card {
+    background-color: #252526;
+    padding: 1.5rem;
+    border-radius: 8px;
+    flex: 1;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+.service-card:hover {
+    border-color: #007acc;
+    transform: translateY(-5px);
+}
+.service-card i {
+    font-size: 2rem;
+    color: #007acc;
+}
+
+/* Terminal */
+.vscode-terminal {
+    background-color: #1e1e1e;
+    border-top: 1px solid #444;
+    padding: 0.8rem;
+    font-size: 0.9rem;
+}
+.terminal-header {
+    display: flex;
+    justify-content: space-between;
+    color: #6a9955;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+.terminal-body p {
+    margin: 0.2rem 0;
+}
